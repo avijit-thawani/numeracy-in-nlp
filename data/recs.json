@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T13:00:22.785Z",
+  "updatedAt": "2026-11-29T13:34:34.292Z",
   "recs": [
     {
       "id": "d7260db07abc181866ddc52dd1fedc52bb975228",
@@ -36,11 +36,11 @@
       "referenceCount": 69,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-11-28",
-      "overlap": 4,
+      "addedAt": "2026-11-29",
+      "overlap": 6,
       "direction": "forward",
-      "score": 43.74704969404005,
-      "why": "past year · cites 4 in your list",
+      "score": 61.919665991912595,
+      "why": "past year · cites 6 in your list",
       "fromReferences": false,
       "freshWindow": "past year",
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/111",
@@ -86,7 +86,7 @@
       "referenceCount": 20,
       "influentialCitationCount": 1,
       "source": null,
-      "addedAt": "2026-11-28",
+      "addedAt": "2026-11-29",
       "overlap": 3,
       "direction": "forward",
       "score": 32.31195002772823,
@@ -131,7 +131,7 @@
       "referenceCount": 32,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-11-28",
+      "addedAt": "2026-11-29",
       "overlap": 3,
       "direction": "forward",
       "score": 22.3421216548516,
@@ -170,7 +170,7 @@
       "referenceCount": 69,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-11-28",
+      "addedAt": "2026-11-29",
       "overlap": 3,
       "direction": "forward",
       "score": 21.765070967015095,
@@ -217,7 +217,7 @@
       "referenceCount": 38,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-11-28",
+      "addedAt": "2026-11-29",
       "overlap": 3,
       "direction": "forward",
       "score": 19.518109544687096,
@@ -254,7 +254,7 @@
       "referenceCount": 18,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-11-28",
+      "addedAt": "2026-11-29",
       "overlap": 3,
       "direction": "forward",
       "score": 19.04042676397249,
@@ -302,11 +302,60 @@
       "referenceCount": 54,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-11-28",
+      "addedAt": "2026-11-29",
       "overlap": 3,
       "direction": "forward",
       "score": 15.872287955505248,
       "why": "past year · cites 3 in your list",
+      "fromReferences": false,
+      "freshWindow": "past year",
+      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/111",
+      "batchPrNumber": 111,
+      "batchBranch": "recs/past-year"
+    },
+    {
+      "id": "4879e131f43bc4ac433b54a9421b331b31c30538",
+      "title": "TabularMath: Evaluating Computational Extrapolation in Tabular Learning via Program-Verified Synthesis",
+      "authors": [
+        "Ze-Rui Cheng",
+        "Jia-Shuo Liu",
+        "Jian-Zhu Yao",
+        "P. Viswanath",
+        "Ge Zhang",
+        "Wen-Hao Huang"
+      ],
+      "topAuthors": [
+        {
+          "name": "P. Viswanath",
+          "hIndex": 56,
+          "authorId": "144768649"
+        },
+        {
+          "name": "Jia-Shuo Liu",
+          "hIndex": 18,
+          "authorId": "2120846500"
+        }
+      ],
+      "affiliations": [
+        "Princeton University"
+      ],
+      "year": 2026,
+      "venue": "arXiv.org",
+      "publicationDate": "2026-01-25",
+      "summary": "This work introduces TabularMath, a benchmark of 114 deterministic computations compiled from GSM8K and AIME problems into verified programs, and evaluates nine tabular methods, closed-form and symbolic regression baselines, and in-context learning with GPT-OSS-120B.",
+      "url": "https://www.semanticscholar.org/paper/4879e131f43bc4ac433b54a9421b331b31c30538",
+      "doi": "10.48550/arXiv.2602.02523",
+      "arxivId": "2602.02523",
+      "pdf": null,
+      "citationCount": 0,
+      "referenceCount": 90,
+      "influentialCitationCount": 0,
+      "source": null,
+      "addedAt": "2026-11-29",
+      "overlap": 4,
+      "direction": "forward",
+      "score": 15.687840665240271,
+      "why": "past year · cites 4 in your list",
       "fromReferences": false,
       "freshWindow": "past year",
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/111",
@@ -350,56 +399,11 @@
       "referenceCount": 175,
       "influentialCitationCount": 3,
       "source": null,
-      "addedAt": "2026-11-28",
+      "addedAt": "2026-11-29",
       "overlap": 9,
       "direction": "forward",
       "score": 100,
       "why": "cites 9 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
-      "batchPrNumber": 112,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "4740ef8dc634864695b5b933f416980b9eb6555b",
-      "title": "An Empirical Investigation of Contextualized Number Prediction",
-      "authors": [
-        "T. Berg-Kirkpatrick",
-        "Daniel M. Spokoyny"
-      ],
-      "topAuthors": [
-        {
-          "name": "T. Berg-Kirkpatrick",
-          "hIndex": 49,
-          "authorId": "2257289790"
-        },
-        {
-          "name": "Daniel M. Spokoyny",
-          "hIndex": 6,
-          "authorId": "2064240141"
-        }
-      ],
-      "affiliations": [
-        "University of California San Diego",
-        "Carnegie Mellon University"
-      ],
-      "year": 2020,
-      "venue": "Conference on Empirical Methods in Natural Language Processing",
-      "publicationDate": "2020-10-20",
-      "summary": "A suite of output distribution parameterizations are introduced that incorporate latent variables to add expressivity and better fit the natural distribution of numeric values in running text, and combine them with both recur-rent and transformer-based encoder architectures.",
-      "url": "https://www.semanticscholar.org/paper/4740ef8dc634864695b5b933f416980b9eb6555b",
-      "doi": "10.48550/arXiv.2011.07961",
-      "arxivId": "2011.07961",
-      "pdf": "https://www.aclweb.org/anthology/2020.emnlp-main.385.pdf",
-      "citationCount": 44,
-      "referenceCount": 31,
-      "influentialCitationCount": 4,
-      "source": null,
-      "addedAt": "2026-11-28",
-      "overlap": 10,
-      "direction": "backward",
-      "score": 98.11049979356633,
-      "why": "cited by 10 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
       "batchPrNumber": 112,
@@ -441,56 +445,56 @@
       "referenceCount": 53,
       "influentialCitationCount": 23,
       "source": null,
-      "addedAt": "2026-11-28",
-      "overlap": 12,
+      "addedAt": "2026-11-29",
+      "overlap": 13,
       "direction": "backward",
-      "score": 96.73962204657029,
-      "why": "cited by 12 in your list",
+      "score": 98.17919975559664,
+      "why": "cited by 13 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
       "batchPrNumber": 112,
       "batchBranch": "recs/most-connected"
     },
     {
-      "id": "678fd7c48efe21434148b4b3482c2b8b3ee618fc",
-      "title": "Deep Neural Solver for Math Word Problems",
+      "id": "4740ef8dc634864695b5b933f416980b9eb6555b",
+      "title": "An Empirical Investigation of Contextualized Number Prediction",
       "authors": [
-        "Yan Wang",
-        "Xiaojiang Liu",
-        "Shuming Shi"
+        "T. Berg-Kirkpatrick",
+        "Daniel M. Spokoyny"
       ],
       "topAuthors": [
         {
-          "name": "Shuming Shi",
-          "hIndex": 41,
-          "authorId": "34720053"
+          "name": "T. Berg-Kirkpatrick",
+          "hIndex": 49,
+          "authorId": "2257289790"
         },
         {
-          "name": "Xiaojiang Liu",
-          "hIndex": 30,
-          "authorId": "3028405"
+          "name": "Daniel M. Spokoyny",
+          "hIndex": 6,
+          "authorId": "2064240141"
         }
       ],
       "affiliations": [
-        "Tencent AI Lab"
+        "University of California San Diego",
+        "Carnegie Mellon University"
       ],
-      "year": 2017,
+      "year": 2020,
       "venue": "Conference on Empirical Methods in Natural Language Processing",
-      "publicationDate": "2017-09-01",
-      "summary": "Experiments conducted on a large dataset show that the RNN model and the hybrid model significantly outperform state-of-the-art statistical learning methods for math word problem solving.",
-      "url": "https://www.semanticscholar.org/paper/678fd7c48efe21434148b4b3482c2b8b3ee618fc",
-      "doi": "10.18653/v1/D17-1088",
-      "arxivId": null,
-      "pdf": "https://www.aclweb.org/anthology/D17-1088.pdf",
-      "citationCount": 405,
-      "referenceCount": 29,
-      "influentialCitationCount": 105,
+      "publicationDate": "2020-10-20",
+      "summary": "A suite of output distribution parameterizations are introduced that incorporate latent variables to add expressivity and better fit the natural distribution of numeric values in running text, and combine them with both recur-rent and transformer-based encoder architectures.",
+      "url": "https://www.semanticscholar.org/paper/4740ef8dc634864695b5b933f416980b9eb6555b",
+      "doi": "10.48550/arXiv.2011.07961",
+      "arxivId": "2011.07961",
+      "pdf": "https://www.aclweb.org/anthology/2020.emnlp-main.385.pdf",
+      "citationCount": 44,
+      "referenceCount": 31,
+      "influentialCitationCount": 4,
       "source": null,
-      "addedAt": "2026-11-28",
-      "overlap": 13,
+      "addedAt": "2026-11-29",
+      "overlap": 11,
       "direction": "backward",
-      "score": 88.11177634502194,
-      "why": "cited by 13 in your list",
+      "score": 98.11049979356633,
+      "why": "cited by 11 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
       "batchPrNumber": 112,
@@ -534,11 +538,56 @@
       "referenceCount": 44,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-11-28",
+      "addedAt": "2026-11-29",
       "overlap": 8,
       "direction": "forward",
       "score": 84.87878048904427,
       "why": "cites 8 in your list",
+      "fromReferences": false,
+      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
+      "batchPrNumber": 112,
+      "batchBranch": "recs/most-connected"
+    },
+    {
+      "id": "678fd7c48efe21434148b4b3482c2b8b3ee618fc",
+      "title": "Deep Neural Solver for Math Word Problems",
+      "authors": [
+        "Yan Wang",
+        "Xiaojiang Liu",
+        "Shuming Shi"
+      ],
+      "topAuthors": [
+        {
+          "name": "Shuming Shi",
+          "hIndex": 41,
+          "authorId": "34720053"
+        },
+        {
+          "name": "Xiaojiang Liu",
+          "hIndex": 30,
+          "authorId": "3028405"
+        }
+      ],
+      "affiliations": [
+        "Tencent AI Lab"
+      ],
+      "year": 2017,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "publicationDate": "2017-09-01",
+      "summary": "Experiments conducted on a large dataset show that the RNN model and the hybrid model significantly outperform state-of-the-art statistical learning methods for math word problem solving.",
+      "url": "https://www.semanticscholar.org/paper/678fd7c48efe21434148b4b3482c2b8b3ee618fc",
+      "doi": "10.18653/v1/D17-1088",
+      "arxivId": null,
+      "pdf": "https://www.aclweb.org/anthology/D17-1088.pdf",
+      "citationCount": 405,
+      "referenceCount": 29,
+      "influentialCitationCount": 105,
+      "source": null,
+      "addedAt": "2026-11-29",
+      "overlap": 13,
+      "direction": "backward",
+      "score": 80.76912831627013,
+      "why": "cited by 13 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
       "batchPrNumber": 112,
@@ -579,59 +628,11 @@
       "referenceCount": 53,
       "influentialCitationCount": 1,
       "source": null,
-      "addedAt": "2026-11-28",
+      "addedAt": "2026-11-29",
       "overlap": 8,
       "direction": "forward",
       "score": 80.60712856837537,
       "why": "cites 8 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
-      "batchPrNumber": 112,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "730043364aed106241ef18ab3e3b5e316802a254",
-      "title": "NumNet: Machine Reading Comprehension with Numerical Reasoning",
-      "authors": [
-        "Qiu Ran",
-        "Yankai Lin",
-        "Peng Li",
-        "Jie Zhou",
-        "Zhiyuan Liu"
-      ],
-      "topAuthors": [
-        {
-          "name": "Zhiyuan Liu",
-          "hIndex": 92,
-          "authorId": "49293587"
-        },
-        {
-          "name": "Yankai Lin",
-          "hIndex": 42,
-          "authorId": "2427350"
-        }
-      ],
-      "affiliations": [
-        "Tsinghua University",
-        "Wechat AI, Tencent Inc."
-      ],
-      "year": 2019,
-      "venue": "Conference on Empirical Methods in Natural Language Processing",
-      "publicationDate": "2019-10-15",
-      "summary": "A numerical MRC model named as NumNet is proposed, which utilizes a numerically-aware graph neural network to consider the comparing information and performs numerical reasoning over numbers in the question and passage, outperforming all existing machine reading comprehension models by considering the numerical relations among numbers.",
-      "url": "https://www.semanticscholar.org/paper/730043364aed106241ef18ab3e3b5e316802a254",
-      "doi": "10.18653/v1/D19-1251",
-      "arxivId": "1910.06701",
-      "pdf": "https://www.aclweb.org/anthology/D19-1251.pdf",
-      "citationCount": 134,
-      "referenceCount": 26,
-      "influentialCitationCount": 30,
-      "source": null,
-      "addedAt": "2026-11-28",
-      "overlap": 9,
-      "direction": "backward",
-      "score": 76.67842002398609,
-      "why": "cited by 9 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
       "batchPrNumber": 112,
@@ -663,7 +664,7 @@
       "referenceCount": 35,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-11-28",
+      "addedAt": "2026-11-29",
       "overlap": 11,
       "direction": "forward",
       "score": 75.73997139482748,
@@ -710,10 +711,105 @@
       "referenceCount": 49,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-11-28",
+      "addedAt": "2026-11-29",
       "overlap": 7,
       "direction": "forward",
       "score": 74.79710586023981,
+      "why": "cites 7 in your list",
+      "fromReferences": false,
+      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
+      "batchPrNumber": 112,
+      "batchBranch": "recs/most-connected"
+    },
+    {
+      "id": "730043364aed106241ef18ab3e3b5e316802a254",
+      "title": "NumNet: Machine Reading Comprehension with Numerical Reasoning",
+      "authors": [
+        "Qiu Ran",
+        "Yankai Lin",
+        "Peng Li",
+        "Jie Zhou",
+        "Zhiyuan Liu"
+      ],
+      "topAuthors": [
+        {
+          "name": "Zhiyuan Liu",
+          "hIndex": 92,
+          "authorId": "49293587"
+        },
+        {
+          "name": "Yankai Lin",
+          "hIndex": 42,
+          "authorId": "2427350"
+        }
+      ],
+      "affiliations": [
+        "Tsinghua University",
+        "Wechat AI, Tencent Inc."
+      ],
+      "year": 2019,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "publicationDate": "2019-10-15",
+      "summary": "A numerical MRC model named as NumNet is proposed, which utilizes a numerically-aware graph neural network to consider the comparing information and performs numerical reasoning over numbers in the question and passage, outperforming all existing machine reading comprehension models by considering the numerical relations among numbers.",
+      "url": "https://www.semanticscholar.org/paper/730043364aed106241ef18ab3e3b5e316802a254",
+      "doi": "10.18653/v1/D19-1251",
+      "arxivId": "1910.06701",
+      "pdf": "https://www.aclweb.org/anthology/D19-1251.pdf",
+      "citationCount": 134,
+      "referenceCount": 26,
+      "influentialCitationCount": 30,
+      "source": null,
+      "addedAt": "2026-11-29",
+      "overlap": 9,
+      "direction": "backward",
+      "score": 70.28855168865391,
+      "why": "cited by 9 in your list",
+      "fromReferences": false,
+      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
+      "batchPrNumber": 112,
+      "batchBranch": "recs/most-connected"
+    },
+    {
+      "id": "9b45af10429681249fafb07c3b6012ea4ce63ffe",
+      "title": "A Causal Framework to Quantify the Robustness of Mathematical Reasoning with Language Models",
+      "authors": [
+        "Alessandro Stolfo",
+        "Zhijing Jin",
+        "Kumar Shridhar",
+        "B. Schoelkopf",
+        "Mrinmaya Sachan"
+      ],
+      "topAuthors": [
+        {
+          "name": "Mrinmaya Sachan",
+          "hIndex": 47,
+          "authorId": "2790926"
+        },
+        {
+          "name": "Zhijing Jin",
+          "hIndex": 32,
+          "authorId": "8752221"
+        }
+      ],
+      "affiliations": [
+        "ETH Zurich"
+      ],
+      "year": 2022,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "publicationDate": "2022-10-21",
+      "summary": "This work proposes a novel framework, which pins down the causal effect of various factors in the input, e.g., the surface form of the problem text, the operands, and math operators on the output solution, and applies this framework on a test bed of math word problems.",
+      "url": "https://www.semanticscholar.org/paper/9b45af10429681249fafb07c3b6012ea4ce63ffe",
+      "doi": "10.48550/arXiv.2210.12023",
+      "arxivId": "2210.12023",
+      "pdf": "http://arxiv.org/pdf/2210.12023",
+      "citationCount": 92,
+      "referenceCount": 78,
+      "influentialCitationCount": 8,
+      "source": null,
+      "addedAt": "2026-11-29",
+      "overlap": 7,
+      "direction": "forward",
+      "score": 69.83398600296938,
       "why": "cites 7 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
@@ -757,103 +853,11 @@
       "referenceCount": 24,
       "influentialCitationCount": 16,
       "source": null,
-      "addedAt": "2026-11-28",
+      "addedAt": "2026-11-29",
       "overlap": 9,
       "direction": "backward",
-      "score": 74.15661067575672,
+      "score": 67.97689311944366,
       "why": "cited by 9 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
-      "batchPrNumber": 112,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "7e1eea0235e1902b6e3219fd9de9105e2f08fd65",
-      "title": "Numerically Grounded Language Models for Semantic Error Correction",
-      "authors": [
-        "G. Spithourakis",
-        "Isabelle Augenstein",
-        "Sebastian Riedel"
-      ],
-      "topAuthors": [
-        {
-          "name": "Sebastian Riedel",
-          "hIndex": 73,
-          "authorId": "48662861"
-        },
-        {
-          "name": "Isabelle Augenstein",
-          "hIndex": 46,
-          "authorId": "1736067"
-        }
-      ],
-      "affiliations": [
-        "University of Copenhagen"
-      ],
-      "year": 2016,
-      "venue": "Conference on Empirical Methods in Natural Language Processing",
-      "publicationDate": "2016-08-01",
-      "summary": "Numerical grounding in language models grounded in numbers within the text improves perplexity and F1 for semantic error correction by 5 points when compared to ungrounded approaches and conditioning on a knowledge base yields further improvements.",
-      "url": "https://www.semanticscholar.org/paper/7e1eea0235e1902b6e3219fd9de9105e2f08fd65",
-      "doi": "10.18653/v1/D16-1101",
-      "arxivId": "1608.04147",
-      "pdf": "https://www.aclweb.org/anthology/D16-1101.pdf",
-      "citationCount": 17,
-      "referenceCount": 24,
-      "influentialCitationCount": 0,
-      "source": null,
-      "addedAt": "2026-11-28",
-      "overlap": 6,
-      "direction": "backward",
-      "score": 71.13967743856342,
-      "why": "cited by 6 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
-      "batchPrNumber": 112,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "9b45af10429681249fafb07c3b6012ea4ce63ffe",
-      "title": "A Causal Framework to Quantify the Robustness of Mathematical Reasoning with Language Models",
-      "authors": [
-        "Alessandro Stolfo",
-        "Zhijing Jin",
-        "Kumar Shridhar",
-        "B. Schoelkopf",
-        "Mrinmaya Sachan"
-      ],
-      "topAuthors": [
-        {
-          "name": "Mrinmaya Sachan",
-          "hIndex": 47,
-          "authorId": "2790926"
-        },
-        {
-          "name": "Zhijing Jin",
-          "hIndex": 32,
-          "authorId": "8752221"
-        }
-      ],
-      "affiliations": [
-        "ETH Zurich"
-      ],
-      "year": 2022,
-      "venue": "Annual Meeting of the Association for Computational Linguistics",
-      "publicationDate": "2022-10-21",
-      "summary": "This work proposes a novel framework, which pins down the causal effect of various factors in the input, e.g., the surface form of the problem text, the operands, and math operators on the output solution, and applies this framework on a test bed of math word problems.",
-      "url": "https://www.semanticscholar.org/paper/9b45af10429681249fafb07c3b6012ea4ce63ffe",
-      "doi": "10.48550/arXiv.2210.12023",
-      "arxivId": "2210.12023",
-      "pdf": "http://arxiv.org/pdf/2210.12023",
-      "citationCount": 92,
-      "referenceCount": 78,
-      "influentialCitationCount": 8,
-      "source": null,
-      "addedAt": "2026-11-28",
-      "overlap": 7,
-      "direction": "forward",
-      "score": 69.83398600296938,
-      "why": "cites 7 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
       "batchPrNumber": 112,
@@ -902,11 +906,56 @@
       "referenceCount": 276,
       "influentialCitationCount": 2,
       "source": null,
-      "addedAt": "2026-11-28",
+      "addedAt": "2026-11-29",
       "overlap": 11,
       "direction": "forward",
-      "score": 65.89879083588946,
+      "score": 65.89817256454779,
       "why": "cites 11 in your list",
+      "fromReferences": false,
+      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
+      "batchPrNumber": 112,
+      "batchBranch": "recs/most-connected"
+    },
+    {
+      "id": "7e1eea0235e1902b6e3219fd9de9105e2f08fd65",
+      "title": "Numerically Grounded Language Models for Semantic Error Correction",
+      "authors": [
+        "G. Spithourakis",
+        "Isabelle Augenstein",
+        "Sebastian Riedel"
+      ],
+      "topAuthors": [
+        {
+          "name": "Sebastian Riedel",
+          "hIndex": 73,
+          "authorId": "48662861"
+        },
+        {
+          "name": "Isabelle Augenstein",
+          "hIndex": 46,
+          "authorId": "1736067"
+        }
+      ],
+      "affiliations": [
+        "University of Copenhagen"
+      ],
+      "year": 2016,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "publicationDate": "2016-08-01",
+      "summary": "Numerical grounding in language models grounded in numbers within the text improves perplexity and F1 for semantic error correction by 5 points when compared to ungrounded approaches and conditioning on a knowledge base yields further improvements.",
+      "url": "https://www.semanticscholar.org/paper/7e1eea0235e1902b6e3219fd9de9105e2f08fd65",
+      "doi": "10.18653/v1/D16-1101",
+      "arxivId": "1608.04147",
+      "pdf": "https://www.aclweb.org/anthology/D16-1101.pdf",
+      "citationCount": 17,
+      "referenceCount": 24,
+      "influentialCitationCount": 0,
+      "source": null,
+      "addedAt": "2026-11-29",
+      "overlap": 6,
+      "direction": "backward",
+      "score": 65.21137098534982,
+      "why": "cited by 6 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
       "batchPrNumber": 112,
@@ -948,10 +997,10 @@
       "referenceCount": 45,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-11-28",
+      "addedAt": "2026-11-29",
       "overlap": 8,
       "direction": "forward",
-      "score": 63.451627376121735,
+      "score": 63.45101026186207,
       "why": "cites 8 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
@@ -993,7 +1042,7 @@
       "referenceCount": 34,
       "influentialCitationCount": 1,
       "source": null,
-      "addedAt": "2026-11-28",
+      "addedAt": "2026-11-29",
       "overlap": 8,
       "direction": "forward",
       "score": 62.43511545808508,
@@ -1041,10 +1090,10 @@
       "referenceCount": 52,
       "influentialCitationCount": 1,
       "source": null,
-      "addedAt": "2026-11-28",
+      "addedAt": "2026-11-29",
       "overlap": 7,
       "direction": "forward",
-      "score": 61.13055269690073,
+      "score": 61.12961030597079,
       "why": "cites 7 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
@@ -1088,55 +1137,11 @@
       "referenceCount": 48,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-11-28",
+      "addedAt": "2026-11-29",
       "overlap": 9,
       "direction": "forward",
-      "score": 57.82688890342759,
+      "score": 57.82595826025637,
       "why": "cites 9 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
-      "batchPrNumber": 112,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "5e4eb58d5b47ac1c73f4cf189497170e75ae6237",
-      "title": "Neural GPUs Learn Algorithms",
-      "authors": [
-        "L. Kaiser",
-        "I. Sutskever"
-      ],
-      "topAuthors": [
-        {
-          "name": "I. Sutskever",
-          "hIndex": 74,
-          "authorId": "1701686"
-        },
-        {
-          "name": "L. Kaiser",
-          "hIndex": 39,
-          "authorId": "40527594"
-        }
-      ],
-      "affiliations": [
-        "Google (United States)"
-      ],
-      "year": 2015,
-      "venue": "International Conference on Learning Representations",
-      "publicationDate": "2015-11-25",
-      "summary": "It is shown that the Neural GPU can be trained on short instances of an algorithmic task and successfully generalize to long instances, and a technique for training deep recurrent networks: parameter sharing relaxation is introduced.",
-      "url": "https://www.semanticscholar.org/paper/5e4eb58d5b47ac1c73f4cf189497170e75ae6237",
-      "doi": "10.48550/arXiv.1511.08228",
-      "arxivId": "1511.08228",
-      "pdf": null,
-      "citationCount": 415,
-      "referenceCount": 36,
-      "influentialCitationCount": 29,
-      "source": null,
-      "addedAt": "2026-11-28",
-      "overlap": 8,
-      "direction": "backward",
-      "score": 57.82311732348732,
-      "why": "cited by 8 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
       "batchPrNumber": 112,
