@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:34:34.292Z",
+  "updatedAt": "2026-11-30T15:29:06.987Z",
   "core": [
     {
       "id": "c8efcc854d97dfc2a42b83316a2109f9d166e43f",
@@ -32,7 +32,7 @@
       "doi": "10.18653/v1/N18-2074",
       "arxivId": "1803.02155",
       "pdf": "https://www.aclweb.org/anthology/N18-2074.pdf",
-      "citationCount": 3050,
+      "citationCount": 3052,
       "referenceCount": 14,
       "influentialCitationCount": 273,
       "source": "https://arxiv.org/abs/1803.02155",
@@ -656,7 +656,7 @@
       "doi": "10.48550/arXiv.2103.03874",
       "arxivId": "2103.03874",
       "pdf": "http://arxiv.org/pdf/2103.03874",
-      "citationCount": 7520,
+      "citationCount": 7522,
       "referenceCount": 72,
       "influentialCitationCount": 1692,
       "source": "https://arxiv.org/abs/2103.03874",
@@ -1430,7 +1430,7 @@
       "doi": "10.18653/v1/N19-1245",
       "arxivId": "1905.13319",
       "pdf": "https://doi.org/10.18653/v1/n19-1245",
-      "citationCount": 970,
+      "citationCount": 971,
       "referenceCount": 25,
       "influentialCitationCount": 121,
       "source": "https://arxiv.org/abs/1905.13319",
