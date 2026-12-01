@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T15:29:06.987Z",
+  "updatedAt": "2026-12-01T22:41:11.116Z",
   "core": [
     {
       "id": "c8efcc854d97dfc2a42b83316a2109f9d166e43f",
@@ -32,7 +32,7 @@
       "doi": "10.18653/v1/N18-2074",
       "arxivId": "1803.02155",
       "pdf": "https://www.aclweb.org/anthology/N18-2074.pdf",
-      "citationCount": 3052,
+      "citationCount": 3055,
       "referenceCount": 14,
       "influentialCitationCount": 273,
       "source": "https://arxiv.org/abs/1803.02155",
@@ -56,7 +56,7 @@
         },
         {
           "name": "He He",
-          "hIndex": 63,
+          "hIndex": 62,
           "authorId": "144533687"
         }
       ],
@@ -69,7 +69,7 @@
       "doi": "10.18653/v1/D18-1256",
       "arxivId": "1808.09637",
       "pdf": "https://www.aclweb.org/anthology/D18-1256.pdf",
-      "citationCount": 286,
+      "citationCount": 287,
       "referenceCount": 34,
       "influentialCitationCount": 50,
       "source": "https://arxiv.org/abs/1808.09637",
@@ -148,7 +148,7 @@
       "pdf": "https://www.aclweb.org/anthology/D19-1332.pdf",
       "citationCount": 251,
       "referenceCount": 36,
-      "influentialCitationCount": 37,
+      "influentialCitationCount": 38,
       "source": "https://arxiv.org/abs/1909.03065",
       "addedAt": "2026-09-12",
       "score": 12.5
@@ -356,7 +356,7 @@
       "topAuthors": [
         {
           "name": "Noah A. Smith",
-          "hIndex": 116,
+          "hIndex": 117,
           "authorId": "144365875"
         },
         {
@@ -458,7 +458,7 @@
       "doi": "10.48550/arXiv.2005.00242",
       "arxivId": "2005.00242",
       "pdf": "https://www.aclweb.org/anthology/2020.emnlp-main.88.pdf",
-      "citationCount": 130,
+      "citationCount": 131,
       "referenceCount": 52,
       "influentialCitationCount": 16,
       "source": "https://arxiv.org/abs/2005.00242",
@@ -635,7 +635,7 @@
       "topAuthors": [
         {
           "name": "D. Song",
-          "hIndex": 143,
+          "hIndex": 142,
           "authorId": "143711382"
         },
         {
@@ -656,9 +656,9 @@
       "doi": "10.48550/arXiv.2103.03874",
       "arxivId": "2103.03874",
       "pdf": "http://arxiv.org/pdf/2103.03874",
-      "citationCount": 7522,
-      "referenceCount": 72,
-      "influentialCitationCount": 1692,
+      "citationCount": 7563,
+      "referenceCount": 70,
+      "influentialCitationCount": 1706,
       "source": "https://arxiv.org/abs/2103.03874",
       "addedAt": "2026-09-12",
       "score": 5
@@ -694,9 +694,9 @@
       "doi": "10.48550/arXiv.2103.07191",
       "arxivId": "2103.07191",
       "pdf": "http://arxiv.org/pdf/2103.07191",
-      "citationCount": 1458,
+      "citationCount": 1462,
       "referenceCount": 28,
-      "influentialCitationCount": 292,
+      "influentialCitationCount": 294,
       "source": "https://arxiv.org/abs/2103.07191",
       "addedAt": "2026-09-12",
       "score": 12.5
@@ -856,7 +856,7 @@
       "doi": "10.18653/v1/N19-1246",
       "arxivId": "1903.00161",
       "pdf": "https://doi.org/10.18653/v1/n19-1246",
-      "citationCount": 1486,
+      "citationCount": 1488,
       "referenceCount": 54,
       "influentialCitationCount": 254,
       "source": "https://arxiv.org/abs/1903.00161",
@@ -1430,9 +1430,9 @@
       "doi": "10.18653/v1/N19-1245",
       "arxivId": "1905.13319",
       "pdf": "https://doi.org/10.18653/v1/n19-1245",
-      "citationCount": 971,
+      "citationCount": 974,
       "referenceCount": 25,
-      "influentialCitationCount": 121,
+      "influentialCitationCount": 122,
       "source": "https://arxiv.org/abs/1905.13319",
       "addedAt": "2026-09-14",
       "score": 37.5
@@ -1566,7 +1566,7 @@
       "topAuthors": [
         {
           "name": "Kewei Tu",
-          "hIndex": 29,
+          "hIndex": 30,
           "authorId": "40341553"
         },
         {
@@ -1683,7 +1683,7 @@
       "topAuthors": [
         {
           "name": "R. Power",
-          "hIndex": 31,
+          "hIndex": 30,
           "authorId": "144585612"
         },
         {
@@ -2176,7 +2176,7 @@
       "topAuthors": [
         {
           "name": "T. Sakamoto",
-          "hIndex": 40,
+          "hIndex": 39,
           "authorId": "6609494"
         },
         {
@@ -2213,7 +2213,7 @@
       "topAuthors": [
         {
           "name": "T. Berg-Kirkpatrick",
-          "hIndex": 49,
+          "hIndex": 50,
           "authorId": "2257289790"
         },
         {
@@ -2480,7 +2480,7 @@
       "topAuthors": [
         {
           "name": "E. Simperl",
-          "hIndex": 44,
+          "hIndex": 45,
           "authorId": "2927032"
         },
         {
