@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:22:08.399Z",
+  "updatedAt": "2026-12-06T13:31:42.291Z",
   "core": [
     {
       "id": "c8efcc854d97dfc2a42b83316a2109f9d166e43f",
@@ -656,7 +656,7 @@
       "doi": "10.48550/arXiv.2103.03874",
       "arxivId": "2103.03874",
       "pdf": "http://arxiv.org/pdf/2103.03874",
-      "citationCount": 7624,
+      "citationCount": 7625,
       "referenceCount": 70,
       "influentialCitationCount": 1721,
       "source": "https://arxiv.org/abs/2103.03874",
@@ -694,7 +694,7 @@
       "doi": "10.48550/arXiv.2103.07191",
       "arxivId": "2103.07191",
       "pdf": "http://arxiv.org/pdf/2103.07191",
-      "citationCount": 1466,
+      "citationCount": 1467,
       "referenceCount": 28,
       "influentialCitationCount": 295,
       "source": "https://arxiv.org/abs/2103.07191",
@@ -2767,7 +2767,7 @@
       "doi": "10.48550/arXiv.2010.05345",
       "arxivId": "2010.05345",
       "pdf": "https://www.aclweb.org/anthology/2020.findings-emnlp.439.pdf",
-      "citationCount": 101,
+      "citationCount": 102,
       "referenceCount": 20,
       "influentialCitationCount": 8,
       "source": "https://arxiv.org/abs/2010.05345",
