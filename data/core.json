@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:34:45.690Z",
+  "updatedAt": "2026-12-09T17:57:11.632Z",
   "core": [
     {
       "id": "c8efcc854d97dfc2a42b83316a2109f9d166e43f",
@@ -32,9 +32,9 @@
       "doi": "10.18653/v1/N18-2074",
       "arxivId": "1803.02155",
       "pdf": "https://www.aclweb.org/anthology/N18-2074.pdf",
-      "citationCount": 3070,
+      "citationCount": 3078,
       "referenceCount": 14,
-      "influentialCitationCount": 273,
+      "influentialCitationCount": 274,
       "source": "https://arxiv.org/abs/1803.02155",
       "addedAt": "2026-09-12",
       "score": 0
@@ -69,7 +69,7 @@
       "doi": "10.18653/v1/D18-1256",
       "arxivId": "1808.09637",
       "pdf": "https://www.aclweb.org/anthology/D18-1256.pdf",
-      "citationCount": 289,
+      "citationCount": 292,
       "referenceCount": 34,
       "influentialCitationCount": 50,
       "source": "https://arxiv.org/abs/1808.09637",
@@ -204,12 +204,12 @@
       "topAuthors": [
         {
           "name": "Jonathan Berant",
-          "hIndex": 61,
+          "hIndex": 62,
           "authorId": "1750652"
         },
         {
           "name": "Yoav Goldberg",
-          "hIndex": 46,
+          "hIndex": 47,
           "authorId": "79775260"
         }
       ],
@@ -280,7 +280,7 @@
       "topAuthors": [
         {
           "name": "J. Gratch",
-          "hIndex": 68,
+          "hIndex": 67,
           "authorId": "145438097"
         },
         {
@@ -361,7 +361,7 @@
         },
         {
           "name": "Eran Yahav",
-          "hIndex": 49,
+          "hIndex": 50,
           "authorId": "1743232"
         }
       ],
@@ -396,7 +396,7 @@
       "topAuthors": [
         {
           "name": "Song-Chun Zhu",
-          "hIndex": 95,
+          "hIndex": 96,
           "authorId": "145380991"
         },
         {
@@ -635,7 +635,7 @@
       "topAuthors": [
         {
           "name": "D. Song",
-          "hIndex": 142,
+          "hIndex": 143,
           "authorId": "143711382"
         },
         {
@@ -656,9 +656,9 @@
       "doi": "10.48550/arXiv.2103.03874",
       "arxivId": "2103.03874",
       "pdf": "http://arxiv.org/pdf/2103.03874",
-      "citationCount": 7635,
+      "citationCount": 7694,
       "referenceCount": 70,
-      "influentialCitationCount": 1722,
+      "influentialCitationCount": 1737,
       "source": "https://arxiv.org/abs/2103.03874",
       "addedAt": "2026-09-12",
       "score": 5
@@ -694,9 +694,9 @@
       "doi": "10.48550/arXiv.2103.07191",
       "arxivId": "2103.07191",
       "pdf": "http://arxiv.org/pdf/2103.07191",
-      "citationCount": 1470,
+      "citationCount": 1479,
       "referenceCount": 28,
-      "influentialCitationCount": 296,
+      "influentialCitationCount": 298,
       "source": "https://arxiv.org/abs/2103.07191",
       "addedAt": "2026-09-12",
       "score": 12.5
@@ -712,7 +712,7 @@
       "topAuthors": [
         {
           "name": "Jonathan Berant",
-          "hIndex": 61,
+          "hIndex": 62,
           "authorId": "1750652"
         },
         {
@@ -773,7 +773,7 @@
       "doi": "10.48550/arXiv.2103.13136",
       "arxivId": "2103.13136",
       "pdf": "http://arxiv.org/pdf/2103.13136",
-      "citationCount": 157,
+      "citationCount": 158,
       "referenceCount": 70,
       "influentialCitationCount": 8,
       "source": "https://arxiv.org/abs/2103.13136",
@@ -814,7 +814,7 @@
       "doi": "10.18653/v1/D19-1534",
       "arxivId": "1909.07940",
       "pdf": "https://www.aclweb.org/anthology/D19-1534.pdf",
-      "citationCount": 345,
+      "citationCount": 346,
       "referenceCount": 30,
       "influentialCitationCount": 38,
       "source": "https://arxiv.org/abs/1909.07940",
@@ -856,9 +856,9 @@
       "doi": "10.18653/v1/N19-1246",
       "arxivId": "1903.00161",
       "pdf": "https://doi.org/10.18653/v1/n19-1246",
-      "citationCount": 1490,
+      "citationCount": 1492,
       "referenceCount": 54,
-      "influentialCitationCount": 254,
+      "influentialCitationCount": 255,
       "source": "https://arxiv.org/abs/1903.00161",
       "addedAt": "2026-09-13",
       "score": 27.500000000000004
@@ -946,7 +946,7 @@
       "topAuthors": [
         {
           "name": "Chitta Baral",
-          "hIndex": 33,
+          "hIndex": 34,
           "authorId": "2064619864"
         },
         {
@@ -1060,7 +1060,7 @@
       "topAuthors": [
         {
           "name": "E. Hovy",
-          "hIndex": 100,
+          "hIndex": 101,
           "authorId": "144547315"
         },
         {
@@ -1220,7 +1220,7 @@
         },
         {
           "name": "Isabelle Augenstein",
-          "hIndex": 46,
+          "hIndex": 47,
           "authorId": "1736067"
         }
       ],
@@ -1339,9 +1339,9 @@
           "authorId": "3366523"
         },
         {
-          "name": "Yang-Hua Xiao",
+          "name": "Si-Hang Jiang",
           "hIndex": 14,
-          "authorId": "2267005966"
+          "authorId": "1999030240"
         }
       ],
       "affiliations": [],
@@ -1410,7 +1410,7 @@
       "topAuthors": [
         {
           "name": "Yejin Choi",
-          "hIndex": 116,
+          "hIndex": 117,
           "authorId": "1699545"
         },
         {
@@ -1430,7 +1430,7 @@
       "doi": "10.18653/v1/N19-1245",
       "arxivId": "1905.13319",
       "pdf": "https://doi.org/10.18653/v1/n19-1245",
-      "citationCount": 977,
+      "citationCount": 980,
       "referenceCount": 25,
       "influentialCitationCount": 122,
       "source": "https://arxiv.org/abs/1905.13319",
@@ -1645,7 +1645,7 @@
       "topAuthors": [
         {
           "name": "P. Vossen",
-          "hIndex": 42,
+          "hIndex": 43,
           "authorId": "1791713"
         },
         {
@@ -1765,7 +1765,7 @@
         },
         {
           "name": "D. Rueckert",
-          "hIndex": 16,
+          "hIndex": 17,
           "authorId": "2091163163"
         }
       ],
@@ -2252,7 +2252,7 @@
       "topAuthors": [
         {
           "name": "E. Hovy",
-          "hIndex": 100,
+          "hIndex": 101,
           "authorId": "144547315"
         },
         {
@@ -2272,7 +2272,7 @@
       "doi": "10.18653/v1/P19-1329",
       "arxivId": null,
       "pdf": "https://www.aclweb.org/anthology/P19-1329.pdf",
-      "citationCount": 66,
+      "citationCount": 67,
       "referenceCount": 36,
       "influentialCitationCount": 7,
       "source": "https://doi.org/10.18653/v1/P19-1329",
@@ -2289,7 +2289,7 @@
       "topAuthors": [
         {
           "name": "Yejin Choi",
-          "hIndex": 116,
+          "hIndex": 117,
           "authorId": "1699545"
         },
         {
@@ -2591,7 +2591,7 @@
       "topAuthors": [
         {
           "name": "Naren Ramakrishnan",
-          "hIndex": 19,
+          "hIndex": 20,
           "authorId": "48651437"
         },
         {
@@ -2670,12 +2670,12 @@
       "topAuthors": [
         {
           "name": "L. Cavedon",
-          "hIndex": 33,
+          "hIndex": 34,
           "authorId": "1788025"
         },
         {
           "name": "Damiano Spina",
-          "hIndex": 21,
+          "hIndex": 20,
           "authorId": "1630446247"
         }
       ],
