@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:24:35.827Z",
+  "updatedAt": "2026-12-16T15:24:47.264Z",
   "core": [
     {
       "id": "c8efcc854d97dfc2a42b83316a2109f9d166e43f",
@@ -12,12 +12,12 @@
       "topAuthors": [
         {
           "name": "J. Uszkoreit",
-          "hIndex": 35,
+          "hIndex": 33,
           "authorId": "39328010"
         },
         {
           "name": "Ashish Vaswani",
-          "hIndex": 27,
+          "hIndex": 28,
           "authorId": "40348417"
         }
       ],
@@ -32,7 +32,7 @@
       "doi": "10.18653/v1/N18-2074",
       "arxivId": "1803.02155",
       "pdf": "https://www.aclweb.org/anthology/N18-2074.pdf",
-      "citationCount": 3097,
+      "citationCount": 3098,
       "referenceCount": 14,
       "influentialCitationCount": 276,
       "source": "https://arxiv.org/abs/1803.02155",
@@ -401,7 +401,7 @@
         },
         {
           "name": "Yixin Zhu",
-          "hIndex": 31,
+          "hIndex": 32,
           "authorId": "2672448"
         }
       ],
@@ -656,9 +656,9 @@
       "doi": "10.48550/arXiv.2103.03874",
       "arxivId": "2103.03874",
       "pdf": "http://arxiv.org/pdf/2103.03874",
-      "citationCount": 7763,
+      "citationCount": 7769,
       "referenceCount": 70,
-      "influentialCitationCount": 1755,
+      "influentialCitationCount": 1757,
       "source": "https://arxiv.org/abs/2103.03874",
       "addedAt": "2026-09-12",
       "score": 5.128205128205128
@@ -1606,12 +1606,12 @@
       "topAuthors": [
         {
           "name": "P. Bhattacharyya",
-          "hIndex": 61,
+          "hIndex": 60,
           "authorId": "145532184"
         },
         {
           "name": "Aditya Joshi",
-          "hIndex": 21,
+          "hIndex": 22,
           "authorId": "145714972"
         }
       ],
@@ -2675,7 +2675,7 @@
         },
         {
           "name": "Damiano Spina",
-          "hIndex": 20,
+          "hIndex": 21,
           "authorId": "1630446247"
         }
       ],
@@ -2703,11 +2703,11 @@
         "Daria Stepanova",
         "Dragan Milchevski",
         "Jannik Strötgen",
-        "G. Weikum"
+        "Gerhard Weikum"
       ],
       "topAuthors": [
         {
-          "name": "G. Weikum",
+          "name": "Gerhard Weikum",
           "hIndex": 84,
           "authorId": "2074754693"
         },
