@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:04:28.168Z",
+  "updatedAt": "2026-12-16T00:24:35.827Z",
   "core": [
     {
       "id": "c8efcc854d97dfc2a42b83316a2109f9d166e43f",
@@ -32,7 +32,7 @@
       "doi": "10.18653/v1/N18-2074",
       "arxivId": "1803.02155",
       "pdf": "https://www.aclweb.org/anthology/N18-2074.pdf",
-      "citationCount": 3093,
+      "citationCount": 3097,
       "referenceCount": 14,
       "influentialCitationCount": 276,
       "source": "https://arxiv.org/abs/1803.02155",
@@ -185,7 +185,7 @@
       "doi": "10.48550/arXiv.1910.06611",
       "arxivId": "1910.06611",
       "pdf": null,
-      "citationCount": 61,
+      "citationCount": 60,
       "referenceCount": 29,
       "influentialCitationCount": 3,
       "source": "https://arxiv.org/abs/1910.06611",
@@ -280,7 +280,7 @@
       "topAuthors": [
         {
           "name": "J. Gratch",
-          "hIndex": 67,
+          "hIndex": 68,
           "authorId": "145438097"
         },
         {
@@ -656,9 +656,9 @@
       "doi": "10.48550/arXiv.2103.03874",
       "arxivId": "2103.03874",
       "pdf": "http://arxiv.org/pdf/2103.03874",
-      "citationCount": 7735,
+      "citationCount": 7763,
       "referenceCount": 70,
-      "influentialCitationCount": 1747,
+      "influentialCitationCount": 1755,
       "source": "https://arxiv.org/abs/2103.03874",
       "addedAt": "2026-09-12",
       "score": 5.128205128205128
@@ -694,7 +694,7 @@
       "doi": "10.48550/arXiv.2103.07191",
       "arxivId": "2103.07191",
       "pdf": "http://arxiv.org/pdf/2103.07191",
-      "citationCount": 1486,
+      "citationCount": 1487,
       "referenceCount": 28,
       "influentialCitationCount": 298,
       "source": "https://arxiv.org/abs/2103.07191",
@@ -717,7 +717,7 @@
         },
         {
           "name": "Mor Geva",
-          "hIndex": 36,
+          "hIndex": 37,
           "authorId": "22245981"
         }
       ],
@@ -775,7 +775,7 @@
       "pdf": "http://arxiv.org/pdf/2103.13136",
       "citationCount": 158,
       "referenceCount": 70,
-      "influentialCitationCount": 8,
+      "influentialCitationCount": 9,
       "source": "https://arxiv.org/abs/2103.13136",
       "addedAt": "2026-09-12",
       "score": 64.1025641025641
@@ -814,7 +814,7 @@
       "doi": "10.18653/v1/D19-1534",
       "arxivId": "1909.07940",
       "pdf": "https://www.aclweb.org/anthology/D19-1534.pdf",
-      "citationCount": 347,
+      "citationCount": 348,
       "referenceCount": 30,
       "influentialCitationCount": 38,
       "source": "https://arxiv.org/abs/1909.07940",
@@ -856,7 +856,7 @@
       "doi": "10.18653/v1/N19-1246",
       "arxivId": "1903.00161",
       "pdf": "https://doi.org/10.18653/v1/n19-1246",
-      "citationCount": 1494,
+      "citationCount": 1495,
       "referenceCount": 54,
       "influentialCitationCount": 255,
       "source": "https://arxiv.org/abs/1903.00161",
@@ -893,7 +893,7 @@
       "doi": "10.48550/arXiv.1904.01557",
       "arxivId": "1904.01557",
       "pdf": "http://arxiv.org/pdf/1904.01557",
-      "citationCount": 559,
+      "citationCount": 558,
       "referenceCount": 32,
       "influentialCitationCount": 57,
       "source": "https://arxiv.org/abs/1904.01557",
@@ -1060,7 +1060,7 @@
       "topAuthors": [
         {
           "name": "E. Hovy",
-          "hIndex": 101,
+          "hIndex": 100,
           "authorId": "144547315"
         },
         {
@@ -1099,7 +1099,7 @@
       "topAuthors": [
         {
           "name": "Doug Downey",
-          "hIndex": 44,
+          "hIndex": 42,
           "authorId": "145612610"
         },
         {
@@ -1454,9 +1454,9 @@
           "authorId": "2185454298"
         },
         {
-          "name": "Mu-Han Zhang",
+          "name": "Yi Hu",
           "hIndex": 7,
-          "authorId": "2257092769"
+          "authorId": "2288333334"
         }
       ],
       "affiliations": [],
@@ -1778,7 +1778,7 @@
       "doi": "10.48550/arXiv.2510.06824",
       "arxivId": "2510.06824",
       "pdf": null,
-      "citationCount": 8,
+      "citationCount": 9,
       "referenceCount": 80,
       "influentialCitationCount": 1,
       "source": "https://arxiv.org/abs/2510.06824",
@@ -2252,7 +2252,7 @@
       "topAuthors": [
         {
           "name": "E. Hovy",
-          "hIndex": 101,
+          "hIndex": 100,
           "authorId": "144547315"
         },
         {
@@ -2363,7 +2363,7 @@
       "topAuthors": [
         {
           "name": "N. Moosavi",
-          "hIndex": 18,
+          "hIndex": 19,
           "authorId": "2182290"
         },
         {
@@ -2517,7 +2517,7 @@
       "topAuthors": [
         {
           "name": "G. Henter",
-          "hIndex": 31,
+          "hIndex": 30,
           "authorId": "2763884"
         },
         {
