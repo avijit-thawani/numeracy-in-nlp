@@ -127,3 +127,68 @@ https://doi.org/10.1145/3485447.3511932
 # Do Language Embeddings capture Scales?
 #   Dan Roth (h=99) · University of Pennsylvania, Oracle · 2020 · 100 citations · cited by 7 in your list
 https://arxiv.org/abs/2010.05345
+
+# --- most connected ---
+# Measurement Extraction with Natural Language Processing: A Review
+#   D. Stolten (h=84) · Forschungszentrum Jülich · 2022 · 25 citations · cites 8 in your list
+https://doi.org/10.18653/v1/2022.findings-emnlp.161
+
+# An Empirical Investigation of Contextualized Number Prediction
+#   T. Berg-Kirkpatrick (h=50) · University of California San Diego · 2020 · 44 citations · cited by 11 in your list
+https://arxiv.org/abs/2011.07961
+
+# Reasoning about Quantities in Natural Language
+#   Dan Roth (h=102) · University of Pennsylvania, Oracle · 2015 · 180 citations · cited by 13 in your list
+https://doi.org/10.1162/tacl_a_00118
+
+# We are IntechOpen, the world’s leading publisher of Open Access books Built by scientists, for scientists
+#   K. Kita (h=13) · 2022 · 4 citations · cites 11 in your list
+https://www.semanticscholar.org/paper/bc2a12ee5cd80980d278ba535c5864217291e26d
+
+# KitchenScale: Learning to predict ingredient quantities from recipe contexts
+#   Jaewoo Kang (h=51) · Korea University · 2023 · 16 citations · cites 7 in your list
+https://arxiv.org/abs/2304.10739
+
+# Introducing Semantic Information for Numerical Attribute Prediction over Knowledge Graphs
+#   Lei Zou (h=36) · Beijing Normal University · 2022 · 8 citations · cites 7 in your list
+https://www.semanticscholar.org/paper/c97bcf9e605938c2bef54f12b2156c678f1a2373
+
+# Deep Neural Solver for Math Word Problems
+#   Shuming Shi (h=41) · Tencent AI Lab · 2017 · 407 citations · cited by 13 in your list
+https://doi.org/10.18653/v1/D17-1088
+
+# Dense Retrieval with Quantity Comparison Intent
+#   Muthusamy Chelliah (h=8) · Indian Institute of Technology Bombay · 2025 · 2 citations · cites 6 in your list
+https://doi.org/10.18653/v1/2025.findings-acl.1220
+
+# NumNet: Machine Reading Comprehension with Numerical Reasoning
+#   Zhiyuan Liu (h=92) · Tsinghua University · 2019 · 134 citations · cited by 9 in your list
+https://arxiv.org/abs/1910.06701
+
+# Mathematical Language Models: A Survey
+#   Jie Zhou (h=21) · East China Normal University · 2023 · 33 citations · cites 10 in your list
+https://arxiv.org/abs/2312.07622
+
+# How well do Computers Solve Math Word Problems? Large-Scale Dataset Construction and Evaluation
+#   Wei-Ying Ma (h=94) · Microsoft Research Asia · 2016 · 159 citations · cited by 9 in your list
+https://doi.org/10.18653/v1/P16-1084
+
+# A Causal Framework to Quantify the Robustness of Mathematical Reasoning with Language Models
+#   Mrinmaya Sachan (h=48) · ETH Zurich · 2022 · 94 citations · cites 6 in your list
+https://arxiv.org/abs/2210.12023
+
+# Numerically Grounded Language Models for Semantic Error Correction
+#   Sebastian Riedel (h=73) · University of Copenhagen · 2016 · 17 citations · cited by 6 in your list
+https://arxiv.org/abs/1608.04147
+
+# Learning Non-linguistic Skills without Sacrificing Linguistic Proficiency
+#   Naren Ramakrishnan (h=20) · Virginia Tech · 2023 · 5 citations · cites 7 in your list
+https://arxiv.org/abs/2305.08246
+
+# Improving Downstream Task Performance by Treating Numbers as Entities
+#   L. Carin (h=101) · Emory University · 2022 · 5 citations · cited by 3 in your list
+https://arxiv.org/abs/2205.03559
+
+# A Survey on Mathematical Reasoning and Optimization with Large Language Models
+#   Ali Forootani (h=12) · Helmholtz Centre for Environmental Research · 2025 · 24 citations · cites 11 in your list
+https://arxiv.org/abs/2503.17726
