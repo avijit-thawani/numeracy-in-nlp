@@ -1,0 +1,11 @@
+{
+  "window": "past month",
+  "proposedAt": "2026-12-19T10:03:18.756Z",
+  "papers": [
+    {
+      "id": "3f0330e7273e467d2a678cc7fe9420e11c482fec",
+      "link": "https://arxiv.org/abs/2612.15417",
+      "title": "A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning"
+    }
+  ]
+}
