@@ -1,6 +1,52 @@
 {
-  "updatedAt": "2026-12-20T10:14:02.874Z",
+  "updatedAt": "2026-12-21T11:58:08.637Z",
   "recs": [
+    {
+      "id": "3f0330e7273e467d2a678cc7fe9420e11c482fec",
+      "title": "A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning",
+      "authors": [
+        "Yi-Xuan Wang",
+        "Yu-Jie Tang",
+        "G. He"
+      ],
+      "topAuthors": [
+        {
+          "name": "G. He",
+          "hIndex": 2,
+          "authorId": "2306558185"
+        },
+        {
+          "name": "Yi-Xuan Wang",
+          "hIndex": 0,
+          "authorId": "2596680506"
+        }
+      ],
+      "affiliations": [
+        "Peking University"
+      ],
+      "year": 2026,
+      "venue": null,
+      "publicationDate": "2026-12-09",
+      "summary": "This work introduces a spatially structured interface that enables a frozen LLM to answer natural-language questions about single-variable, two-dimensional numerical fields and trains the interface with autoregressive answer generation and auxiliary numerical reconstruction, keeping the pretrained LLM fixed.",
+      "url": "https://www.semanticscholar.org/paper/3f0330e7273e467d2a678cc7fe9420e11c482fec",
+      "doi": null,
+      "arxivId": "2612.15417",
+      "pdf": null,
+      "citationCount": 0,
+      "referenceCount": 33,
+      "influentialCitationCount": 0,
+      "source": null,
+      "addedAt": "2026-12-21",
+      "overlap": 3,
+      "direction": "forward",
+      "score": 22.437691292974144,
+      "why": "past month · cites 3 in your list",
+      "fromReferences": false,
+      "freshWindow": "past month",
+      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/107",
+      "batchPrNumber": 107,
+      "batchBranch": "recs/past-month"
+    },
     {
       "id": "d7260db07abc181866ddc52dd1fedc52bb975228",
       "title": "Neural Isomorphic Fields: A Transformer-based Algebraic Numerical Embedding",
@@ -36,7 +82,7 @@
       "referenceCount": 69,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 6,
       "direction": "forward",
       "score": 76.94698166852265,
@@ -86,10 +132,189 @@
       "referenceCount": 20,
       "influentialCitationCount": 1,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 3,
       "direction": "forward",
       "score": 34.83063177708362,
+      "why": "past year · cites 3 in your list",
+      "fromReferences": false,
+      "freshWindow": "past year",
+      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/111",
+      "batchPrNumber": 111,
+      "batchBranch": "recs/past-year"
+    },
+    {
+      "id": "7563a855eb7b7599aef824b62407e87f5e8e5221",
+      "title": "Towards Robust Numerical Claim Verification",
+      "authors": [
+        "Peter Røysland Aarnes",
+        "Vinay Setty"
+      ],
+      "topAuthors": [
+        {
+          "name": "Vinay Setty",
+          "hIndex": 19,
+          "authorId": "2852530"
+        },
+        {
+          "name": "Peter Røysland Aarnes",
+          "hIndex": 1,
+          "authorId": "2314691438"
+        }
+      ],
+      "affiliations": [
+        "University of Stavanger"
+      ],
+      "year": 2026,
+      "venue": "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026",
+      "publicationDate": "2026-09-30",
+      "summary": "Using parameter-efficient fine-tuning, small Qwen3 models reach 98.7% accuracy on label-flipping perturbations, outperforming larger zero-shot models and frontier systems and generalising to unseen perturbation types, indicating robust numerical decision boundaries rather than memorised edits.",
+      "url": "https://www.semanticscholar.org/paper/7563a855eb7b7599aef824b62407e87f5e8e5221",
+      "doi": "10.18653/2026.findings-aacl.197",
+      "arxivId": "2610.00689",
+      "pdf": "https://aclanthology.org/2026.findings-aacl.197.pdf",
+      "citationCount": 0,
+      "referenceCount": 32,
+      "influentialCitationCount": 0,
+      "source": null,
+      "addedAt": "2026-12-21",
+      "overlap": 3,
+      "direction": "forward",
+      "score": 24.59162849455671,
+      "why": "past year · cites 3 in your list",
+      "fromReferences": false,
+      "freshWindow": "past year",
+      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/111",
+      "batchPrNumber": 111,
+      "batchBranch": "recs/past-year"
+    },
+    {
+      "id": "83eec4161f84925073f8ae9de47fcef755e4ba27",
+      "title": "Even GPT-5.2 Can't Count to Five: The Case for Zero-Error Horizons in Trustworthy LLMs",
+      "authors": [
+        "Ryoma Sato"
+      ],
+      "topAuthors": [
+        {
+          "name": "Ryoma Sato",
+          "hIndex": 3,
+          "authorId": "2330247302"
+        }
+      ],
+      "affiliations": [
+        "National Institute of Informatics"
+      ],
+      "year": 2026,
+      "venue": "arXiv.org",
+      "publicationDate": "2026-01-22",
+      "summary": "",
+      "url": "https://www.semanticscholar.org/paper/83eec4161f84925073f8ae9de47fcef755e4ba27",
+      "doi": "10.48550/arXiv.2601.15714",
+      "arxivId": "2601.15714",
+      "pdf": null,
+      "citationCount": 1,
+      "referenceCount": 69,
+      "influentialCitationCount": 0,
+      "source": null,
+      "addedAt": "2026-12-21",
+      "overlap": 3,
+      "direction": "forward",
+      "score": 23.491343006961756,
+      "why": "past year · cites 3 in your list",
+      "fromReferences": false,
+      "freshWindow": "past year",
+      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/111",
+      "batchPrNumber": 111,
+      "batchBranch": "recs/past-year"
+    },
+    {
+      "id": "5547a415240210d67812763c2d2837311a2c5c3f",
+      "title": "AI-rithmetic",
+      "authors": [
+        "Alex Bie",
+        "Travis Dick",
+        "A. Kulesza",
+        "P. Raghavan",
+        "Vinod Raman",
+        "S. Vassilvitskii"
+      ],
+      "topAuthors": [
+        {
+          "name": "P. Raghavan",
+          "hIndex": 76,
+          "authorId": "145503401"
+        },
+        {
+          "name": "S. Vassilvitskii",
+          "hIndex": 47,
+          "authorId": "1749789"
+        }
+      ],
+      "affiliations": [],
+      "year": 2026,
+      "venue": "arXiv.org",
+      "publicationDate": "2026-02-11",
+      "summary": "It is demonstrated empirically that all frontier models suffer significantly degraded accuracy for integer addition as the number of digits increases, and most errors made by these models are highly interpretable and can be attributed to either operand misalignment or a failure to correctly carry.",
+      "url": "https://www.semanticscholar.org/paper/5547a415240210d67812763c2d2837311a2c5c3f",
+      "doi": "10.48550/arXiv.2602.10416",
+      "arxivId": "2602.10416",
+      "pdf": null,
+      "citationCount": 1,
+      "referenceCount": 38,
+      "influentialCitationCount": 0,
+      "source": null,
+      "addedAt": "2026-12-21",
+      "overlap": 3,
+      "direction": "forward",
+      "score": 21.541504256793875,
+      "why": "past year · cites 3 in your list",
+      "fromReferences": false,
+      "freshWindow": "past year",
+      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/111",
+      "batchPrNumber": 111,
+      "batchBranch": "recs/past-year"
+    },
+    {
+      "id": "462217fc592f46bb3f6171ab51abe3f8fbf04055",
+      "title": "NPCNet: Navigator-Driven Pseudo Text for Deep Clustering of Early Sepsis Phenotyping",
+      "authors": [
+        "Pi-Ju Tsai",
+        "Charkkri Limbud",
+        "Kuan-Fu Chen",
+        "Yi-Ju Tseng"
+      ],
+      "topAuthors": [
+        {
+          "name": "Pi-Ju Tsai",
+          "hIndex": 1,
+          "authorId": "2395907977"
+        },
+        {
+          "name": "Charkkri Limbud",
+          "hIndex": 1,
+          "authorId": "2210999040"
+        }
+      ],
+      "affiliations": [
+        "National Yang Ming Chiao Tung University",
+        "Chang Gung University"
+      ],
+      "year": 2026,
+      "venue": "arXiv.org",
+      "publicationDate": "2026-02-03",
+      "summary": "A novel clustering network that comprises a text embedding generator, a clustering operator, and a target navigator is proposed, which identifies four distinct sepsis phenotypes with divergent SOFA trajectories and distinguishes patients likely to improve from those at risk of deterioration.",
+      "url": "https://www.semanticscholar.org/paper/462217fc592f46bb3f6171ab51abe3f8fbf04055",
+      "doi": "10.48550/arXiv.2602.03562",
+      "arxivId": "2602.03562",
+      "pdf": null,
+      "citationCount": 0,
+      "referenceCount": 54,
+      "influentialCitationCount": 0,
+      "source": null,
+      "addedAt": "2026-12-21",
+      "overlap": 3,
+      "direction": "forward",
+      "score": 17.493607038250357,
       "why": "past year · cites 3 in your list",
       "fromReferences": false,
       "freshWindow": "past year",
@@ -136,56 +361,11 @@
       "referenceCount": 90,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 4,
       "direction": "forward",
-      "score": 17.27841056186325,
+      "score": 17.275796907742244,
       "why": "past year · cites 4 in your list",
-      "fromReferences": false,
-      "freshWindow": "past year",
-      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/111",
-      "batchPrNumber": 111,
-      "batchBranch": "recs/past-year"
-    },
-    {
-      "id": "45f5db8ae09cb858c1803c235470aca76f59d507",
-      "title": "ANI: Adaptive Numerical Injection for Unifying Semantic and Arithmetic Representations in Numerical Reasoning",
-      "authors": [
-        "Jinsung Jeon",
-        "Seung-won Hwang"
-      ],
-      "topAuthors": [
-        {
-          "name": "Jinsung Jeon",
-          "hIndex": 9,
-          "authorId": "2106414808"
-        },
-        {
-          "name": "Seung-won Hwang",
-          "hIndex": 6,
-          "authorId": "2274001968"
-        }
-      ],
-      "affiliations": [
-        "Seoul National University"
-      ],
-      "year": 2026,
-      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
-      "publicationDate": "2026-09-30",
-      "summary": "This work proposes ANI (Adaptive Numerical Injection), a hybrid framework that governs the selective injection of numerical features based on the semantic context and demonstrates that ANI enhances MATH performance by 9.5 points over the official reference model, while maintaining robust performance on general linguistic benchmarks.",
-      "url": "https://www.semanticscholar.org/paper/45f5db8ae09cb858c1803c235470aca76f59d507",
-      "doi": "10.18653/2026.emnlp-main.1110",
-      "arxivId": "2609.39294",
-      "pdf": "https://aclanthology.org/2026.emnlp-main.1110.pdf",
-      "citationCount": 0,
-      "referenceCount": 24,
-      "influentialCitationCount": 0,
-      "source": null,
-      "addedAt": "2026-12-20",
-      "overlap": 3,
-      "direction": "forward",
-      "score": 13.954638743217346,
-      "why": "past year · cites 3 in your list",
       "fromReferences": false,
       "freshWindow": "past year",
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/111",
@@ -229,7 +409,7 @@
       "referenceCount": 175,
       "influentialCitationCount": 3,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 8,
       "direction": "forward",
       "score": 100,
@@ -274,7 +454,7 @@
       "referenceCount": 31,
       "influentialCitationCount": 4,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 11,
       "direction": "backward",
       "score": 98.14032224873793,
@@ -320,10 +500,10 @@
       "referenceCount": 53,
       "influentialCitationCount": 23,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 13,
       "direction": "backward",
-      "score": 98.13690048592996,
+      "score": 98.02761636118996,
       "why": "cited by 13 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
@@ -356,10 +536,10 @@
       "referenceCount": 35,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 11,
       "direction": "forward",
-      "score": 83.59590905391458,
+      "score": 83.59419082851853,
       "why": "cites 11 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
@@ -404,7 +584,7 @@
       "referenceCount": 44,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 7,
       "direction": "forward",
       "score": 83.45597913901221,
@@ -449,7 +629,7 @@
       "referenceCount": 53,
       "influentialCitationCount": 1,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 7,
       "direction": "forward",
       "score": 81.90861304843288,
@@ -494,10 +674,10 @@
       "referenceCount": 29,
       "influentialCitationCount": 106,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 13,
       "direction": "backward",
-      "score": 80.69452010949347,
+      "score": 80.65482775377917,
       "why": "cited by 13 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
@@ -541,10 +721,10 @@
       "referenceCount": 49,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 6,
       "direction": "forward",
-      "score": 75.25643696774445,
+      "score": 74.29460916427037,
       "why": "cites 6 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
@@ -589,7 +769,7 @@
       "referenceCount": 26,
       "influentialCitationCount": 30,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 9,
       "direction": "backward",
       "score": 70.2582687528614,
@@ -642,10 +822,10 @@
       "referenceCount": 276,
       "influentialCitationCount": 2,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 10,
       "direction": "forward",
-      "score": 69.34645058245196,
+      "score": 69.34460975450342,
       "why": "cites 10 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
@@ -689,7 +869,7 @@
       "referenceCount": 24,
       "influentialCitationCount": 16,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 9,
       "direction": "backward",
       "score": 67.9476061325837,
@@ -736,7 +916,7 @@
       "referenceCount": 78,
       "influentialCitationCount": 8,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 6,
       "direction": "forward",
       "score": 66.46080635114289,
@@ -781,7 +961,7 @@
       "referenceCount": 24,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 6,
       "direction": "backward",
       "score": 65.18327548881379,
@@ -827,10 +1007,10 @@
       "referenceCount": 45,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 7,
       "direction": "forward",
-      "score": 63.50724012731587,
+      "score": 63.506566158725896,
       "why": "cites 7 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
@@ -874,7 +1054,7 @@
       "referenceCount": 25,
       "influentialCitationCount": 0,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 3,
       "direction": "backward",
       "score": 62.965038036152684,
@@ -912,10 +1092,10 @@
       "referenceCount": 283,
       "influentialCitationCount": 2,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 11,
       "direction": "forward",
-      "score": 62.53571654896544,
+      "score": 62.53324720041674,
       "why": "cites 11 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
@@ -957,195 +1137,11 @@
       "referenceCount": 34,
       "influentialCitationCount": 1,
       "source": null,
-      "addedAt": "2026-12-20",
+      "addedAt": "2026-12-21",
       "overlap": 7,
       "direction": "forward",
       "score": 62.28383141682598,
       "why": "cites 7 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
-      "batchPrNumber": 112,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "320c1c6647a5b975c901347f71638c881888686b",
-      "title": "NQuAD: 70,000+ Questions for Machine Comprehension of the Numerals in Text",
-      "authors": [
-        "Chung-Chi Chen",
-        "Hen-Hsen Huang",
-        "Hsin-Hsi Chen"
-      ],
-      "topAuthors": [
-        {
-          "name": "Hsin-Hsi Chen",
-          "hIndex": 40,
-          "authorId": "153924342"
-        },
-        {
-          "name": "Hen-Hsen Huang",
-          "hIndex": 16,
-          "authorId": "152354730"
-        }
-      ],
-      "affiliations": [
-        "National Taiwan University",
-        "Academia Sinica"
-      ],
-      "year": 2021,
-      "venue": "International Conference on Information and Knowledge Management",
-      "publicationDate": "2021-10-26",
-      "summary": "A Numeral-related Question Answering Dataset, NQuAD, for fine-grained numeracy, is presented, and several baselines for future works are proposed and it is shown that N QuAD is more challenging than the numeral- related questions in other datasets.",
-      "url": "https://www.semanticscholar.org/paper/320c1c6647a5b975c901347f71638c881888686b",
-      "doi": "10.1145/3459637.3482155",
-      "arxivId": null,
-      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3459637.3482155",
-      "citationCount": 15,
-      "referenceCount": 30,
-      "influentialCitationCount": 5,
-      "source": null,
-      "addedAt": "2026-12-20",
-      "overlap": 6,
-      "direction": "forward",
-      "score": 58.4533054715992,
-      "why": "cites 6 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
-      "batchPrNumber": 112,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "31ce5f641dd3fc8898babe4754e3c9c231423289",
-      "title": "Number Entity Recognition",
-      "authors": [
-        "Dhanasekar Sundararaman",
-        "Vivek Subramanian",
-        "Guoyin Wang",
-        "Liyan Xu",
-        "L. Carin"
-      ],
-      "topAuthors": [
-        {
-          "name": "L. Carin",
-          "hIndex": 101,
-          "authorId": "145006560"
-        },
-        {
-          "name": "Guoyin Wang",
-          "hIndex": 52,
-          "authorId": "1700522"
-        }
-      ],
-      "affiliations": [
-        "Emory University"
-      ],
-      "year": 2022,
-      "venue": "arXiv.org",
-      "publicationDate": null,
-      "summary": "This work proposes a classiﬁcation of numbers into entities that helps NLP models perform well on several tasks, including a handcrafted Fill-In-The-Blank (FITB) task and on question answering using joint embeddings, outperforming the BERT and RoBERTa baseline classi-cation.",
-      "url": "https://www.semanticscholar.org/paper/31ce5f641dd3fc8898babe4754e3c9c231423289",
-      "doi": "10.48550/arXiv.2205.03559",
-      "arxivId": null,
-      "pdf": "http://arxiv.org/pdf/2205.03559",
-      "citationCount": 2,
-      "referenceCount": 22,
-      "influentialCitationCount": 0,
-      "source": null,
-      "addedAt": "2026-12-20",
-      "overlap": 6,
-      "direction": "forward",
-      "score": 58.4214540210956,
-      "why": "cites 6 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
-      "batchPrNumber": 112,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "32a20c29b0ebe7e4487d8c0d124b9fff271d1d0d",
-      "title": "Probing Numerical Concepts in Financial Text with BERT Models",
-      "authors": [
-        "Shanyue Guo",
-        "Le Qiu",
-        "E. Chersoni"
-      ],
-      "topAuthors": [
-        {
-          "name": "E. Chersoni",
-          "hIndex": 23,
-          "authorId": "3433809"
-        },
-        {
-          "name": "Le Qiu",
-          "hIndex": 2,
-          "authorId": "2289957955"
-        }
-      ],
-      "affiliations": [],
-      "year": null,
-      "venue": null,
-      "publicationDate": null,
-      "summary": "This paper analyzes the embeddings of different BERT-based models by testing them on supervised and unsupervised probing tasks for financial numeral understanding and value ordering, showing that LMs with different types of training have complementary strengths.",
-      "url": "https://www.semanticscholar.org/paper/32a20c29b0ebe7e4487d8c0d124b9fff271d1d0d",
-      "doi": null,
-      "arxivId": null,
-      "pdf": null,
-      "citationCount": 0,
-      "referenceCount": 28,
-      "influentialCitationCount": 0,
-      "source": null,
-      "addedAt": "2026-12-20",
-      "overlap": 5,
-      "direction": "forward",
-      "score": 57.524820789033285,
-      "why": "cites 5 in your list",
-      "fromReferences": false,
-      "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
-      "batchPrNumber": 112,
-      "batchBranch": "recs/most-connected"
-    },
-    {
-      "id": "1a174b63d294f96568517b91f2c8d6c9362118b5",
-      "title": "Towards Robust Numerical Question Answering: Diagnosing Numerical Capabilities of NLP Systems",
-      "authors": [
-        "Jialiang Xu",
-        "Mengyu Zhou",
-        "Xinyi He",
-        "Shi Han",
-        "Dong-Mei Zhang"
-      ],
-      "topAuthors": [
-        {
-          "name": "Shi Han",
-          "hIndex": 31,
-          "authorId": "2109750123"
-        },
-        {
-          "name": "Dong-Mei Zhang",
-          "hIndex": 27,
-          "authorId": "2140415600"
-        }
-      ],
-      "affiliations": [
-        "Microsoft (United States)",
-        "University of Illinois Urbana-Champaign"
-      ],
-      "year": 2022,
-      "venue": "Conference on Empirical Methods in Natural Language Processing",
-      "publicationDate": "2022-11-14",
-      "summary": "This paper proposes to conduct numerical capability diagnosis on a series of Numerical Question Answering systems and datasets and investigates the effectiveness of applying perturbations as data augmentation to relieve systems’ lack of robust numerical capabilities.",
-      "url": "https://www.semanticscholar.org/paper/1a174b63d294f96568517b91f2c8d6c9362118b5",
-      "doi": "10.48550/arXiv.2211.07455",
-      "arxivId": "2211.07455",
-      "pdf": "https://arxiv.org/pdf/2211.07455",
-      "citationCount": 12,
-      "referenceCount": 52,
-      "influentialCitationCount": 1,
-      "source": null,
-      "addedAt": "2026-12-20",
-      "overlap": 6,
-      "direction": "forward",
-      "score": 57.339932999585045,
-      "why": "cites 6 in your list",
       "fromReferences": false,
       "batchPrUrl": "https://github.com/avijit-thawani/numeracy-in-nlp/pull/112",
       "batchPrNumber": 112,
