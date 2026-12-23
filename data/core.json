@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:43:24.270Z",
+  "updatedAt": "2026-12-23T11:35:49.419Z",
   "core": [
     {
       "id": "c8efcc854d97dfc2a42b83316a2109f9d166e43f",
@@ -12,7 +12,7 @@
       "topAuthors": [
         {
           "name": "J. Uszkoreit",
-          "hIndex": 33,
+          "hIndex": 34,
           "authorId": "39328010"
         },
         {
@@ -32,7 +32,7 @@
       "doi": "10.18653/v1/N18-2074",
       "arxivId": "1803.02155",
       "pdf": "https://www.aclweb.org/anthology/N18-2074.pdf",
-      "citationCount": 3119,
+      "citationCount": 3121,
       "referenceCount": 14,
       "influentialCitationCount": 276,
       "source": "https://arxiv.org/abs/1803.02155",
@@ -69,7 +69,7 @@
       "doi": "10.18653/v1/D18-1256",
       "arxivId": "1808.09637",
       "pdf": "https://www.aclweb.org/anthology/D18-1256.pdf",
-      "citationCount": 297,
+      "citationCount": 298,
       "referenceCount": 34,
       "influentialCitationCount": 51,
       "source": "https://arxiv.org/abs/1808.09637",
@@ -209,7 +209,7 @@
         },
         {
           "name": "Yoav Goldberg",
-          "hIndex": 47,
+          "hIndex": 46,
           "authorId": "79775260"
         }
       ],
@@ -298,7 +298,7 @@
       "doi": "10.48550/arXiv.2004.02363",
       "arxivId": "2004.02363",
       "pdf": "http://arxiv.org/pdf/2004.02363",
-      "citationCount": 6,
+      "citationCount": 7,
       "referenceCount": 15,
       "influentialCitationCount": 0,
       "source": "https://arxiv.org/abs/2004.02363",
@@ -356,7 +356,7 @@
       "topAuthors": [
         {
           "name": "Noah A. Smith",
-          "hIndex": 117,
+          "hIndex": 126,
           "authorId": "144365875"
         },
         {
@@ -562,7 +562,7 @@
         },
         {
           "name": "V. Šmídl",
-          "hIndex": 21,
+          "hIndex": 22,
           "authorId": "10192900"
         }
       ],
@@ -656,9 +656,9 @@
       "doi": "10.48550/arXiv.2103.03874",
       "arxivId": "2103.03874",
       "pdf": "http://arxiv.org/pdf/2103.03874",
-      "citationCount": 7865,
+      "citationCount": 7919,
       "referenceCount": 70,
-      "influentialCitationCount": 1773,
+      "influentialCitationCount": 1788,
       "source": "https://arxiv.org/abs/2103.03874",
       "addedAt": "2026-09-12",
       "score": 5.128205128205128
@@ -694,9 +694,9 @@
       "doi": "10.48550/arXiv.2103.07191",
       "arxivId": "2103.07191",
       "pdf": "http://arxiv.org/pdf/2103.07191",
-      "citationCount": 1497,
+      "citationCount": 1501,
       "referenceCount": 29,
-      "influentialCitationCount": 301,
+      "influentialCitationCount": 302,
       "source": "https://arxiv.org/abs/2103.07191",
       "addedAt": "2026-09-12",
       "score": 12.82051282051282
@@ -793,7 +793,7 @@
       "topAuthors": [
         {
           "name": "Sameer Singh",
-          "hIndex": 66,
+          "hIndex": 67,
           "authorId": "34650964"
         },
         {
@@ -835,7 +835,7 @@
       "topAuthors": [
         {
           "name": "Sameer Singh",
-          "hIndex": 66,
+          "hIndex": 67,
           "authorId": "34650964"
         },
         {
@@ -856,7 +856,7 @@
       "doi": "10.18653/v1/N19-1246",
       "arxivId": "1903.00161",
       "pdf": "https://doi.org/10.18653/v1/n19-1246",
-      "citationCount": 1504,
+      "citationCount": 1509,
       "referenceCount": 54,
       "influentialCitationCount": 255,
       "source": "https://arxiv.org/abs/1903.00161",
@@ -1099,7 +1099,7 @@
       "topAuthors": [
         {
           "name": "Doug Downey",
-          "hIndex": 42,
+          "hIndex": 44,
           "authorId": "145612610"
         },
         {
@@ -1415,7 +1415,7 @@
         },
         {
           "name": "Hannaneh Hajishirzi",
-          "hIndex": 87,
+          "hIndex": 102,
           "authorId": "2548384"
         }
       ],
@@ -1430,9 +1430,9 @@
       "doi": "10.18653/v1/N19-1245",
       "arxivId": "1905.13319",
       "pdf": "https://doi.org/10.18653/v1/n19-1245",
-      "citationCount": 987,
+      "citationCount": 991,
       "referenceCount": 25,
-      "influentialCitationCount": 122,
+      "influentialCitationCount": 123,
       "source": "https://arxiv.org/abs/1905.13319",
       "addedAt": "2026-09-14",
       "score": 38.46153846153847
@@ -1524,7 +1524,7 @@
       "topAuthors": [
         {
           "name": "Hsin-Hsi Chen",
-          "hIndex": 40,
+          "hIndex": 39,
           "authorId": "153924342"
         },
         {
@@ -1738,7 +1738,7 @@
       "url": "https://www.semanticscholar.org/paper/01034e5d9539f208a2e848fc5fc65047b995ddc7",
       "doi": "10.1145/3802049",
       "arxivId": "2603.04741",
-      "pdf": "https://arxiv.org/pdf/2603.04741",
+      "pdf": "https://dl.acm.org/doi/10.1145/3802049",
       "citationCount": 1,
       "referenceCount": 84,
       "influentialCitationCount": 0,
@@ -1837,14 +1837,14 @@
       ],
       "topAuthors": [
         {
-          "name": "Allan Kardec Duailibe Barros",
-          "hIndex": 1,
-          "authorId": "2478630669"
-        },
-        {
           "name": "Antonio de Sousa Leitão",
           "hIndex": 0,
           "authorId": "2522567643"
+        },
+        {
+          "name": "Allan Kardec Duailibe Barros",
+          "hIndex": 0,
+          "authorId": "2478630669"
         }
       ],
       "affiliations": [],
