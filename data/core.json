@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:32:49.700Z",
+  "updatedAt": "2026-12-26T10:59:35.093Z",
   "core": [
     {
       "id": "c8efcc854d97dfc2a42b83316a2109f9d166e43f",
@@ -32,7 +32,7 @@
       "doi": "10.18653/v1/N18-2074",
       "arxivId": "1803.02155",
       "pdf": "https://www.aclweb.org/anthology/N18-2074.pdf",
-      "citationCount": 3127,
+      "citationCount": 3129,
       "referenceCount": 14,
       "influentialCitationCount": 276,
       "source": "https://arxiv.org/abs/1803.02155",
@@ -656,9 +656,9 @@
       "doi": "10.48550/arXiv.2103.03874",
       "arxivId": "2103.03874",
       "pdf": "http://arxiv.org/pdf/2103.03874",
-      "citationCount": 7955,
+      "citationCount": 7964,
       "referenceCount": 70,
-      "influentialCitationCount": 1794,
+      "influentialCitationCount": 1799,
       "source": "https://arxiv.org/abs/2103.03874",
       "addedAt": "2026-09-12",
       "score": 5.128205128205128
@@ -694,7 +694,7 @@
       "doi": "10.48550/arXiv.2103.07191",
       "arxivId": "2103.07191",
       "pdf": "http://arxiv.org/pdf/2103.07191",
-      "citationCount": 1506,
+      "citationCount": 1508,
       "referenceCount": 29,
       "influentialCitationCount": 303,
       "source": "https://arxiv.org/abs/2103.07191",
@@ -2124,7 +2124,7 @@
       "doi": "10.3390/app14020744",
       "arxivId": "2303.07735",
       "pdf": "https://www.mdpi.com/2076-3417/14/2/744/pdf?version=1705331724",
-      "citationCount": 41,
+      "citationCount": 42,
       "referenceCount": 120,
       "influentialCitationCount": 0,
       "source": "https://arxiv.org/abs/2303.07735",
