@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:59:35.093Z",
+  "updatedAt": "2026-12-27T11:11:11.404Z",
   "core": [
     {
       "id": "c8efcc854d97dfc2a42b83316a2109f9d166e43f",
@@ -69,7 +69,7 @@
       "doi": "10.18653/v1/D18-1256",
       "arxivId": "1808.09637",
       "pdf": "https://www.aclweb.org/anthology/D18-1256.pdf",
-      "citationCount": 298,
+      "citationCount": 299,
       "referenceCount": 34,
       "influentialCitationCount": 51,
       "source": "https://arxiv.org/abs/1808.09637",
@@ -656,9 +656,9 @@
       "doi": "10.48550/arXiv.2103.03874",
       "arxivId": "2103.03874",
       "pdf": "http://arxiv.org/pdf/2103.03874",
-      "citationCount": 7964,
+      "citationCount": 7980,
       "referenceCount": 70,
-      "influentialCitationCount": 1799,
+      "influentialCitationCount": 1804,
       "source": "https://arxiv.org/abs/2103.03874",
       "addedAt": "2026-09-12",
       "score": 5.128205128205128
@@ -694,9 +694,9 @@
       "doi": "10.48550/arXiv.2103.07191",
       "arxivId": "2103.07191",
       "pdf": "http://arxiv.org/pdf/2103.07191",
-      "citationCount": 1508,
+      "citationCount": 1514,
       "referenceCount": 29,
-      "influentialCitationCount": 303,
+      "influentialCitationCount": 304,
       "source": "https://arxiv.org/abs/2103.07191",
       "addedAt": "2026-09-12",
       "score": 12.82051282051282
@@ -1430,7 +1430,7 @@
       "doi": "10.18653/v1/N19-1245",
       "arxivId": "1905.13319",
       "pdf": "https://doi.org/10.18653/v1/n19-1245",
-      "citationCount": 994,
+      "citationCount": 997,
       "referenceCount": 25,
       "influentialCitationCount": 124,
       "source": "https://arxiv.org/abs/1905.13319",
@@ -2194,7 +2194,7 @@
       "doi": "10.18653/v1/2023.findings-acl.295",
       "arxivId": null,
       "pdf": "https://aclanthology.org/2023.findings-acl.295.pdf",
-      "citationCount": 1,
+      "citationCount": 2,
       "referenceCount": 32,
       "influentialCitationCount": 0,
       "source": "https://doi.org/10.18653/v1/2023.findings-acl.295",
