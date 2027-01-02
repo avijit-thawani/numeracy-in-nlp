@@ -4,7 +4,7 @@
 
 A living survey of numeracy in NLP
 
-**73** in your list · **25** Recs · updated 2027-01-01
+**73** in your list · **25** Recs · updated 2027-01-02
 
 ## ✨ Recs
 
